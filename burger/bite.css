@@ -1,0 +1,31 @@
+h1 {
+  margin-top: 10px;
+  font-size: 100px;
+  color: wheat;
+  font-weight: 100px;
+}
+p {
+  font-size: 30px;
+  color: darkgray;
+}
+h4 {
+  font-size: 30px;
+  color: lightgreen;
+}
+#story span {
+  font-style: italic;
+  font-size: 40px;
+}
+table {
+  border: 5px solid white;
+}
+thead,
+tbody,
+ul {
+  color: wheat;
+  font-size: 30px;
+}
+#butt {
+  text-align: center;
+  
+}
